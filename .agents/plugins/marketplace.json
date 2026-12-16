@@ -1,0 +1,20 @@
+{
+  "name": "buyingcommons-plugins",
+  "interface": {
+    "displayName": "BuyingCommons"
+  },
+  "plugins": [
+    {
+      "name": "buyingcommons",
+      "source": {
+        "source": "local",
+        "path": "./plugins/buyingcommons"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

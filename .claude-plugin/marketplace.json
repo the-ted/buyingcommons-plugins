@@ -1,0 +1,15 @@
+{
+  "name": "buyingcommons-plugins",
+  "description": "Firsthand product advice from BuyingCommons members.",
+  "owner": {
+    "name": "BuyingCommons",
+    "url": "https://buyingcommons.org"
+  },
+  "plugins": [
+    {
+      "name": "buyingcommons",
+      "source": "./plugins/buyingcommons",
+      "description": "Use BuyingCommons to compare firsthand purchases, ask owners and share approved reviews."
+    }
+  ]
+}

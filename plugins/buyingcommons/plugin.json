@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buyingcommons",
+  "license": "MIT",
+  "version": "1.0.0",
+  "homepage": "https://buyingcommons.org",
+  "description": "Use BuyingCommons to compare firsthand purchases, ask owners and share approved reviews.",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/onboarding/SKILL.md",
+      "interface": {
+        "websiteURL": "https://buyingcommons.org",
+        "privacyPolicyURL": "https://buyingcommons.org/privacy",
+        "termsOfServiceURL": "https://buyingcommons.org/terms",
+        "displayName": "BuyingCommons",
+        "defaultPrompt": [
+          "Help me set up BuyingCommons."
+        ]
+      }
+    }
+  }
+}

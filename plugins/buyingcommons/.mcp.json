@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "buyingcommons": {
+      "type": "http",
+      "url": "https://buyingcommons.org/mcp"
+    }
+  }
+}

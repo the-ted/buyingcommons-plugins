@@ -1,0 +1,16 @@
+{
+  "name": "buyingcommons",
+  "license": "MIT",
+  "version": "1.0.0",
+  "homepage": "https://buyingcommons.org",
+  "description": "Use BuyingCommons to compare firsthand purchases, ask owners and share approved reviews.",
+  "displayName": "BuyingCommons",
+  "author": {
+    "name": "BuyingCommons",
+    "url": "https://buyingcommons.org"
+  },
+  "repository": "https://github.com/the-ted/buyingcommons-plugins",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://buyingcommons.org/privacy",
+  "termsOfServiceUrl": "https://buyingcommons.org/terms"
+}
