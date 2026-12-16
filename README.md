@@ -29,7 +29,7 @@ codex plugin marketplace add the-ted/buyingcommons-plugins
 codex plugin add buyingcommons@buyingcommons-plugins
 ```
 
-Open a new session and connect BuyingCommons when prompted.
+Run `codex mcp list` to confirm that BuyingCommons is enabled. If it needs authentication, run `codex mcp login buyingcommons`. Open a new session after connecting.
 
 ## Start using BuyingCommons
 

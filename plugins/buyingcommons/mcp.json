@@ -3,22 +3,7 @@
   "mcpServers": {
     "buyingcommons": {
       "type": "streamable-http",
-      "url": "https://buyingcommons.org/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://buyingcommons.org/authorize",
-            "tokenUrl": "https://buyingcommons.org/token",
-            "client": {
-              "mode": "cimd"
-            },
-            "baseScopes": [
-              "board"
-            ]
-          }
-        }
-      }
+      "url": "https://buyingcommons.org/mcp"
     }
   }
 }
