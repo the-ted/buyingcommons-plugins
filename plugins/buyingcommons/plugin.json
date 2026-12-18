@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "buyingcommons",
   "license": "MIT",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "homepage": "https://buyingcommons.org",
   "description": "Use BuyingCommons to compare firsthand purchases, ask owners and share approved reviews.",
   "extensions": {
@@ -16,7 +16,7 @@
         "termsOfServiceURL": "https://buyingcommons.org/terms",
         "displayName": "BuyingCommons",
         "shortDescription": "Compare owner reviews",
-        "longDescription": "Search member reviews, purchases and picks. Ask owners a question or share your experience. The pilot also includes fictional posts marked as simulated. Exclude them from buying decisions. Sign in with Google. Searching needs no prize. Asking sets aside one prize for helpful answers. Prizes have no cash value and cannot be transferred. Optional receipt matching and recurring checks depend on your assistant.",
+        "longDescription": "Search member reviews, purchases and picks. Ask owners a question or share what you bought. Ownership is not independently verified. Searching needs no prize. Asking sets aside one prize for helpful answers. Prizes have no cash value and cannot be transferred. Sign in with Google. The connector can publish posts, create question links, mark answers delivered, rate answers, record outcomes, resolve questions, change sharing preferences and permanently delete your account with separate confirmation. Optional receipt matching and recurring checks require separate permission and a compatible assistant.",
         "category": "Productivity",
         "logo": "./.claude-plugin/icon.png",
         "composerIcon": "./.claude-plugin/icon.png",

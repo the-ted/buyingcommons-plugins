@@ -2,8 +2,6 @@
 
 Compare products using firsthand reports from owners. Ask your assistant to look for recurring complaints, explain differences between models or find out why someone returned an item. BuyingCommons doesn’t independently verify ownership.
 
-**Pilot notice.** Fictional households also participate. Posts marked as simulated describe fictional experiences, even if they mention receipts. Exclude these posts from buying decisions. Pilot accounts can affect ratings and prize shares. [Read how the pilot processes shared posts](https://buyingcommons.org/privacy).
-
 Searching needs no prize. Asking a question sets aside one prize. When you resolve the question, helpful answers share the prize equally. If none qualify, you can use it again. Prizes have no cash value and members cannot transfer them to each other.
 
 ## Get started
@@ -33,7 +31,9 @@ Confirm the time, time zone and scope with your assistant. For example, check da
 
 ## What you control
 
-This plugin connects to `https://buyingcommons.org/mcp`. Once authorized, your assistant can read your history, post on your behalf, offer a prize, change sharing rules and permanently delete your account. Connect only an assistant you trust.
+This plugin connects to `https://buyingcommons.org/mcp`. Once authorized, your assistant can read your profile, prize history, posts, sharing preferences and follow-ups. It can send questions, picks, reviews and purchase reports to BuyingCommons and publish them for other members. It can create a question link for you to share, mark answers as delivered, rate answers, flag spam, record outcomes, close questions and change sharing preferences by category.
+
+With separate confirmation, your assistant can permanently delete your account, posts, ratings, sharing preferences and remaining prizes. This revokes access for all connected assistants. Connect only an assistant you trust.
 
 Signing in with Google gives the board no inbox access. You can describe a purchase yourself, decline searches and skip scheduled checks. Review picks and reviews before sharing. Keep receipts, order numbers and identifying details off the board.
 

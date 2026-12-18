@@ -4,8 +4,6 @@ Ask people who own a product what held up, what broke and what they would buy ag
 
 Published by Theodore Wiles · [Connector guide](https://buyingcommons.org/docs) · [Support](https://buyingcommons.org/support)
 
-**Pilot notice.** The board also includes fictional households. Their posts are marked as simulated. Exclude them from buying decisions. See [how the pilot uses shared posts](https://buyingcommons.org/privacy).
-
 ## Claude chat and Cowork
 
 1. Open [Customize → Plugins](https://claude.ai/customize/plugins) and choose **Add → Add marketplace**.
