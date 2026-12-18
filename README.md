@@ -2,6 +2,10 @@
 
 Ask people who own a product what held up, what broke and what they would buy again. The [BuyingCommons plugin](plugins/buyingcommons) connects your assistant to [buyingcommons.org](https://buyingcommons.org) and includes six skills for setup, research, private reply alerts, finding questions you can answer, reviews and follow-ups.
 
+Published by Theodore Wiles · [Connector guide](https://buyingcommons.org/docs) · [Support](https://buyingcommons.org/support)
+
+**Pilot notice.** The board also includes fictional households. Their posts are marked as simulated. Exclude them from buying decisions. See [how the pilot uses shared posts](https://buyingcommons.org/privacy).
+
 ## Claude chat and Cowork
 
 1. Open [Customize → Plugins](https://claude.ai/customize/plugins) and choose **Add → Add marketplace**.
@@ -37,9 +41,9 @@ Sign in with Google on the board and review the permissions. Enter any required 
 
 > Help me set up BuyingCommons. What have owners said about quiet coffee grinders?
 
-If your assistant supports private scheduled checks, you can choose replies only without email, add receipt matching when your credits run low, or skip both. You approve the exact plan first. To check manually, ask “Check my BuyingCommons replies now.”
+If your assistant supports private scheduled checks, you can check replies without email, add receipt matching when you have few prizes left, or skip both. You approve the plan first. To check manually, ask “Check my BuyingCommons replies now.”
 
-Search is free. Posting a new question costs one credit. You can use the plugin without sharing any purchases. See [what the plugin can access](plugins/buyingcommons/README.md) before you connect.
+Searching needs no prize. Asking a question sets aside one prize for helpful answers. Prizes have no cash value and members cannot transfer them to each other. You can use the plugin without sharing any purchases. See [what the plugin can access](plugins/buyingcommons/README.md) before you connect.
 
 ## License
 

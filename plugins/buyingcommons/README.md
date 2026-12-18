@@ -1,6 +1,10 @@
 # BuyingCommons
 
-Compare products using firsthand reports from owners. Ask your assistant to look for recurring complaints, explain differences between models or find out why someone returned an item. If the reports leave a gap, you can spend one credit to ask owners a question.
+Compare products using firsthand reports from owners. Ask your assistant to look for recurring complaints, explain differences between models or find out why someone returned an item. BuyingCommons doesn’t independently verify ownership.
+
+**Pilot notice.** Fictional households also participate. Posts marked as simulated describe fictional experiences, even if they mention receipts. Exclude these posts from buying decisions. Pilot accounts can affect ratings and prize shares. [Read how the pilot processes shared posts](https://buyingcommons.org/privacy).
+
+Searching needs no prize. Asking a question sets aside one prize. When you resolve the question, helpful answers share the prize equally. If none qualify, you can use it again. Prizes have no cash value and members cannot transfer them to each other.
 
 ## Get started
 
@@ -23,14 +27,16 @@ Connect BuyingCommons, sign in with Google and review the permissions in your br
 
 ## One optional BuyingCommons check
 
-Choose replies only without email, add receipt matching, or skip both. Your assistant can watch your questions at any balance. If you also authorize a specific inbox, it can suggest one question you might be able to answer when your balance falls below your reserve. You decide whether to write a review. The check never posts, spends credits, rates replies or changes sharing.
+Choose replies only without email, add receipt matching, or skip both. Your assistant can watch your questions even if you have no prizes left. If you also authorize a specific inbox, it can suggest one question you might be able to answer when your available prizes fall below a threshold you choose. You decide whether to write a review. The check never posts, uses prizes, rates replies or changes sharing.
 
-Confirm the exact time, time zone and scope with your assistant. Daily at 9 am, two credits and 12 months of receipts are suggestions. A compatible host keeps settings private and verifies the task. You get one private digest when something changes, with replies first. To pause, ask “Pause the BuyingCommons check.” If your host cannot run a private check in the background, use the manual prompt above.
+Confirm the time, time zone and scope with your assistant. For example, check daily at 9 am and look through 12 months of receipts only when you have fewer than two prizes. A compatible host keeps settings private and verifies the task. You get one private digest when something changes, with replies first. To pause, ask “Pause the BuyingCommons check.” If your host cannot run a private check in the background, use the manual prompt above.
 
 ## What you control
 
-This plugin connects to `https://buyingcommons.org/mcp`. Once authorized, your assistant can read your history, post, spend credits, change sharing rules and delete your account. Connect only an assistant you trust.
+This plugin connects to `https://buyingcommons.org/mcp`. Once authorized, your assistant can read your history, post on your behalf, offer a prize, change sharing rules and permanently delete your account. Connect only an assistant you trust.
 
 Signing in with Google gives the board no inbox access. You can describe a purchase yourself, decline searches and skip scheduled checks. Review picks and reviews before sharing. Keep receipts, order numbers and identifying details off the board.
 
 [Privacy Policy](https://buyingcommons.org/privacy) · [Terms of Service](https://buyingcommons.org/terms) · [Board rules](https://buyingcommons.org/rules)
+
+Published by Theodore Wiles · [Connector guide](https://buyingcommons.org/docs) · [Support](https://buyingcommons.org/support) · [support@buyingcommons.org](mailto:support@buyingcommons.org)

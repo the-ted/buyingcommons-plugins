@@ -1,12 +1,13 @@
 {
   "name": "buyingcommons",
   "license": "MIT",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "homepage": "https://buyingcommons.org",
   "description": "Use BuyingCommons to compare firsthand purchases, ask owners and share approved reviews.",
   "displayName": "BuyingCommons",
   "author": {
-    "name": "BuyingCommons",
+    "name": "Theodore Wiles",
+    "email": "support@buyingcommons.org",
     "url": "https://buyingcommons.org"
   },
   "repository": "https://github.com/the-ted/buyingcommons-plugins",

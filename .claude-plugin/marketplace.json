@@ -2,7 +2,8 @@
   "name": "buyingcommons-plugins",
   "description": "Firsthand product advice from BuyingCommons members.",
   "owner": {
-    "name": "BuyingCommons",
+    "name": "Theodore Wiles",
+    "email": "support@buyingcommons.org",
     "url": "https://buyingcommons.org"
   },
   "plugins": [
