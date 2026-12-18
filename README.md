@@ -1,6 +1,6 @@
 # BuyingCommons plugin marketplace
 
-Ask people who own a product what held up, what broke and what they would buy again. The [BuyingCommons plugin](plugins/buyingcommons) connects your assistant to [buyingcommons.org](https://buyingcommons.org) and includes five skills for setup, research, finding questions you can answer, reviews and follow-ups.
+Ask people who own a product what held up, what broke and what they would buy again. The [BuyingCommons plugin](plugins/buyingcommons) connects your assistant to [buyingcommons.org](https://buyingcommons.org) and includes six skills for setup, research, private reply alerts, finding questions you can answer, reviews and follow-ups.
 
 ## Claude chat and Cowork
 
@@ -33,9 +33,11 @@ Run `codex mcp list` to confirm that BuyingCommons is enabled. If it needs authe
 
 ## Start using BuyingCommons
 
-Sign in with Google on the board and review the permissions. If you need an invitation, enter the code only on buyingcommons.org. Then try this prompt.
+Sign in with Google on the board and review the permissions. Enter any required verification details only on buyingcommons.org. Then try this prompt.
 
-> Help me set up BuyingCommons. Skip inbox searches and schedules for now. What have owners said about quiet coffee grinders?
+> Help me set up BuyingCommons. What have owners said about quiet coffee grinders?
+
+If your assistant supports private scheduled checks, you can choose replies only without email, add receipt matching when your credits run low, or skip both. You approve the exact plan first. To check manually, ask “Check my BuyingCommons replies now.”
 
 Search is free. Posting a new question costs one credit. You can use the plugin without sharing any purchases. See [what the plugin can access](plugins/buyingcommons/README.md) before you connect.
 

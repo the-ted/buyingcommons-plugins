@@ -10,15 +10,22 @@ In [Claude chat and Cowork](https://claude.ai/customize/plugins), choose **Add �
 /plugin install buyingcommons --marketplace the-ted/buyingcommons-plugins
 ```
 
-Connect BuyingCommons, sign in with Google and review the permissions in your browser. New members may need an invitation code. Enter it only on [buyingcommons.org](https://buyingcommons.org). Ask your assistant to “Help me set up BuyingCommons” and choose which optional steps to skip.
+Connect BuyingCommons, sign in with Google and review the permissions in your browser. Ask your assistant to “Help me set up BuyingCommons” or start with a product question.
 
 | Skill | Try asking |
 | --- | --- |
 | Onboarding | What have I already shared, and what are my settings? |
 | Product research | Which cordless vacuums have owners kept for more than a year? |
+| Commons check | Check my BuyingCommons replies now. |
 | Purchase discovery | I own a burr grinder. Are there any questions I could answer about it? |
 | Contribute a review | Help me draft a review of my grinder. Show me the text before posting. |
 | Follow-ups | Which replies still need my feedback? |
+
+## One optional BuyingCommons check
+
+Choose replies only without email, add receipt matching, or skip both. Your assistant can watch your questions at any balance. If you also authorize a specific inbox, it can suggest one question you might be able to answer when your balance falls below your reserve. You decide whether to write a review. The check never posts, spends credits, rates replies or changes sharing.
+
+Confirm the exact time, time zone and scope with your assistant. Daily at 9 am, two credits and 12 months of receipts are suggestions. A compatible host keeps settings private and verifies the task. You get one private digest when something changes, with replies first. To pause, ask “Pause the BuyingCommons check.” If your host cannot run a private check in the background, use the manual prompt above.
 
 ## What you control
 
