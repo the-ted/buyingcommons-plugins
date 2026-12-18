@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "buyingcommons",
   "license": "MIT",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "homepage": "https://buyingcommons.org",
   "description": "Use BuyingCommons to compare firsthand purchases, ask owners and share approved reviews.",
   "extensions": {
